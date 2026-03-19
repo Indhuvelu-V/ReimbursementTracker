@@ -1,0 +1,6 @@
+C:\Users\Indhu.V\OneDrive - New American Funding\Desktop\INDHU\ReimbursementTrackerSolution\ReimbursementTest\bin\Debug\net8.0\CoverletSourceRootsMapping_ReimbursementTest
+C:\Users\Indhu.V\OneDrive - New American Funding\Desktop\INDHU\ReimbursementTrackerSolution\ReimbursementTest\obj\Debug\net8.0\ReimbursementTest.csproj.AssemblyReference.cache
+C:\Users\Indhu.V\OneDrive - New American Funding\Desktop\INDHU\ReimbursementTrackerSolution\ReimbursementTest\obj\Debug\net8.0\ReimbursementTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Indhu.V\OneDrive - New American Funding\Desktop\INDHU\ReimbursementTrackerSolution\ReimbursementTest\obj\Debug\net8.0\ReimbursementTest.AssemblyInfoInputs.cache
+C:\Users\Indhu.V\OneDrive - New American Funding\Desktop\INDHU\ReimbursementTrackerSolution\ReimbursementTest\obj\Debug\net8.0\ReimbursementTest.AssemblyInfo.cs
+C:\Users\Indhu.V\OneDrive - New American Funding\Desktop\INDHU\ReimbursementTrackerSolution\ReimbursementTest\obj\Debug\net8.0\ReimbursementTest.csproj.CoreCompileInputs.cache
