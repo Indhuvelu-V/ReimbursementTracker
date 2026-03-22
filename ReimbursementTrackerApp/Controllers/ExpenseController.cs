@@ -244,14 +244,26 @@ namespace ReimbursementTrackerApp.Controllers
                 return StatusCode(500, new { message = "Failed to fetch expenses", details = ex.Message });
             }
         }
+        // =====================================================
+        // GET user EXPENSES
+        // =====================================================
 
-        //employee expense
-        [HttpGet("my")]
-        [Authorize(Roles = "Employee")]
+
+        [HttpGet("userexpenses")]
+        [Authorize] // 🔒 Any authenticated user
         public async Task<IActionResult> GetMyExpenses()
         {
             var result = await _service.GetMyExpenses();
             return Ok(result);
         }
+
+        ////employee expense
+        //[HttpGet("Users")]
+        //[Authorize(Roles = "Employee,Admin,Manager,Finance")]
+        //public async Task<IActionResult> GetMyExpenses()
+        //{
+        //    var result = await _service.GetMyExpenses();
+        //    return Ok(result);
+        //}
     }
 }

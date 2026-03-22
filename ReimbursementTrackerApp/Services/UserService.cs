@@ -160,60 +160,6 @@ namespace ReimbursementTrackerApp.Services
             }
         }
 
-        // =====================================================
-        // 4️⃣ EMPLOYEE DASHBOARD
-        // =====================================================
-        public async Task<EmployeeDashboardDto?> GetEmployeeDashboard(string userId)
-        {
-            var users = await _userRepo.GetAllAsync();
-            var user = users?.FirstOrDefault(u => u.UserId == userId);
-
-            if (user == null)
-                throw new KeyNotFoundException($"User {userId} not found.");
-
-            if (user.Status != UserStatus.Active)
-                throw new UnauthorizedAccessException("User account is not active.");
-
-            var expenses = user.Expenses ?? new List<Expense>();
-
-            await _auditLogService.CreateLog(new CreateAuditLogsRequestDto
-            {
-                Action = $"Viewed dashboard for User {userId}"
-            });
-
-            return new EmployeeDashboardDto
-            {
-                UserId = user.UserId,
-                UserName = user.UserName,
-                Department = user.Department.ToString(),
-
-                TotalExpenses = expenses.Count,
-                PendingCount = expenses.Count(e => e.Status == ExpenseStatus.Submitted),
-                ApprovedCount = expenses.Count(e => e.Status == ExpenseStatus.Approved),
-                PaidCount = expenses.Count(e => e.Status == ExpenseStatus.Paid),
-
-                Expenses = expenses.Select(e => new CreateExpenseResponseDto
-                {
-                    ExpenseId = e.ExpenseId,
-                    CategoryId = e.CategoryId,
-                    CategoryName = e.Category?.CategoryName.ToString() ?? "",
-                    Amount = e.Amount,
-                    AmountInRupees = $"₹{e.Amount:N2}",
-                    ExpenseDate = e.ExpenseDate.ToString("dd-MM-yyyy"),
-                    Status = e.Status.ToString(),
-                    CanEdit = e.Status == ExpenseStatus.Draft
-                }).ToList(),
-
-                Notifications = user.Notifications?
-                    .Select(n => new CreateNotificationResponseDto
-                    {
-                        NotificationId = n.NotificationId,
-                        Message = n.Message,
-                        ReadStatus = n.ReadStatus,
-                        CreatedAt = n.CreatedAt
-                    }).ToList()
-                    ?? new List<CreateNotificationResponseDto>()
-            };
-        }
+       
     }
 }

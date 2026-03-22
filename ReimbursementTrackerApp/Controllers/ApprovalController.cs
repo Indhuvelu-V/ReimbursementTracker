@@ -51,28 +51,28 @@ namespace ReimbursementTrackerApp.Controllers
         // ======================================================
         // 2️⃣ Finance Approval (Payment)
         // ======================================================
-        [HttpPost("finance")]
-        [Authorize(Roles = "Finance")]
-        public async Task<IActionResult> FinanceApproval([FromQuery] string expenseId, [FromQuery] string financeId)
-        {
-            try
-            {
-                var result = await _approvalService.FinanceApproval(expenseId, financeId);
-                return Ok(result);
-            }
-            catch (KeyNotFoundException ex)
-            {
-                return NotFound(new { message = ex.Message });
-            }
-            catch (InvalidOperationException ex)
-            {
-                return BadRequest(new { message = ex.Message });
-            }
-            catch (Exception ex)
-            {
-                return StatusCode(500, new { message = "An unexpected error occurred.", details = ex.Message });
-            }
-        }
+        //[HttpPost("finance")]
+        //[Authorize(Roles = "Finance")]
+        //public async Task<IActionResult> FinanceApproval([FromQuery] string expenseId, [FromQuery] string financeId)
+        //{
+        //    try
+        //    {
+        //        var result = await _approvalService.FinanceApproval(expenseId, financeId);
+        //        return Ok(result);
+        //    }
+        //    catch (KeyNotFoundException ex)
+        //    {
+        //        return NotFound(new { message = ex.Message });
+        //    }
+        //    catch (InvalidOperationException ex)
+        //    {
+        //        return BadRequest(new { message = ex.Message });
+        //    }
+        //    catch (Exception ex)
+        //    {
+        //        return StatusCode(500, new { message = "An unexpected error occurred.", details = ex.Message });
+        //    }
+        //}
 
         // ======================================================
         // 3️⃣ Admin View All Approvals

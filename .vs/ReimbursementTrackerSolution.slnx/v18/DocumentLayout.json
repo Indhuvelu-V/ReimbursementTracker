@@ -3,14 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -59,8 +51,130 @@
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\services\\approvalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createexpenserequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createexpenserequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createnotificationrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createnotificationrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\auditlogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\auditlogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\common\\paginationparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\common\\paginationparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\iauditlogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\iauditlogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createauditlogsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createauditlogsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\auditlogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\auditlogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createauditlogsrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createauditlogsrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\iexpenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\iexpenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createexpenseresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createexpenseresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\expensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\expensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\categoryseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\categoryseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createpaymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createpaymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createpaymentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createpaymentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\reimbursementtrackerapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\reimbursementtrackerapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\iapprovalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\iapprovalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\approvalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\approvalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Indhu.V\\Downloads\\service-logging-changes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Indhu.V\\AppData\\Local\\Temp\\f0591cea-2b3a-46db-99b7-703ac2db96f4_files.zip.6f4\\ApprovalService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\approval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\approval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -71,32 +185,8 @@
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\expensecategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\expensecategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\categoryseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\categoryseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\auditlogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\auditlogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\approval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\approval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\helper\\currencyhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -131,28 +221,8 @@
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createpolicyresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createpaymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createpaymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createpaymentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createpaymentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createnotificationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createnotificationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createnotificationrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createnotificationrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createexpenseresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createexpenseresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createexpenserequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createexpenserequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createexpensecategoryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -161,14 +231,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createexpensecategoryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createexpensecategoryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createauditlogsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createauditlogsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createauditlogsrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\createauditlogsrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\dtos\\createapprovalresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -191,16 +253,8 @@
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\dtos\\checkuserrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\common\\paginationparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\common\\paginationparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\models\\common\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\models\\common\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -215,20 +269,8 @@
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\ipolicyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\ipasswordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\ipasswordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\iexpenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\iexpenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\iexpensecategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -239,14 +281,6 @@
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\iauditlogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\iauditlogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\interfaces\\iapprovalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\interfaces\\iapprovalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\exceptions\\unauthorizedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\exceptions\\unauthorizedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -255,24 +289,8 @@
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\policycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\policycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\expensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\expensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\expensecategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -283,24 +301,12 @@
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\auditlogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\auditlogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\controllers\\approvalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\controllers\\approvalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\contexts\\reimbursementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\contexts\\reimbursementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{76214A40-F6ED-4621-B97F-196CDAA26A0C}|ReimbursementTest\\ReimbursementTest.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtest\\reimbursementtest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{76214A40-F6ED-4621-B97F-196CDAA26A0C}|ReimbursementTest\\ReimbursementTest.csproj|solutionrelative:reimbursementtest\\reimbursementtest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\reimbursementtrackerapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|solutionrelative:reimbursementtrackerapp\\reimbursementtrackerapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D65C3ADC-D004-A306-E367-C17D787DDFDA}|ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj|c:\\users\\indhu.v\\onedrive - new american funding\\desktop\\indhu\\reimbursementtrackersolution\\reimbursementtrackerapp\\migrations\\20260316161442_reimbursement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -383,695 +389,214 @@
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "PasswordService.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\PasswordService.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\PasswordService.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\PasswordService.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Services\\PasswordService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAcwCQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T06:25:43.472Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "PaymentService.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\PaymentService.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\PaymentService.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\PaymentService.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Services\\PaymentService.cs",
-              "ViewState": "AgIAAIsAAAAAAAAAAAAcwKwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T10:53:05.334Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "PolicyService.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\PolicyService.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\PolicyService.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\PolicyService.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Services\\PolicyService.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAiwDUAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T07:46:12.108Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "TokenService.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\TokenService.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\TokenService.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\TokenService.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Services\\TokenService.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAcwC0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T06:31:02.576Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "UserService.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\UserService.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\UserService.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\UserService.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Services\\UserService.cs",
-              "ViewState": "AgIAALcAAAAAAAAAAAAmwNoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T07:31:32.44Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Program.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Program.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Program.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Program.cs",
-              "ViewState": "AgIAAJAAAAAAAAAAAAAmwLMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T05:40:59.145Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\appsettings.json",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\appsettings.json",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\appsettings.json",
-              "RelativeToolTip": "ReimbursementTrackerApp\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-22T05:38:20.99Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "NotificationService.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\NotificationService.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\NotificationService.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\NotificationService.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Services\\NotificationService.cs",
-              "ViewState": "AgIAAHEAAAAAAAAAAAAmwJQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T07:01:10.578Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
               "Title": "ExpenseService.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\ExpenseService.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\ExpenseService.cs",
               "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\ExpenseService.cs",
               "RelativeToolTip": "ReimbursementTrackerApp\\Services\\ExpenseService.cs",
-              "ViewState": "AgIAAPYAAAAAAAAAAAAiwBgBAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA4BAAAAAAAAAAAAACoBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-23T05:45:50.307Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 5,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\NotificationService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\NotificationService.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Services\\NotificationService.cs",
+              "ViewState": "AgIAAB4BAAAAAAAAAAAAADoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T07:01:10.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PasswordService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\PasswordService.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\PasswordService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\PasswordService.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Services\\PasswordService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAxwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:25:43.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\PaymentService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\PaymentService.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Services\\PaymentService.cs",
+              "ViewState": "AgIAAEQCAAAAAAAAAAAAAGACAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:53:05.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PolicyService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\PolicyService.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\PolicyService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\PolicyService.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Services\\PolicyService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAxwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T07:46:12.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\TokenService.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Services\\TokenService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:31:02.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\UserService.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Services\\UserService.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAwKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T07:31:32.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "ExpenseCategoryService.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\ExpenseCategoryService.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\ExpenseCategoryService.cs",
               "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\ExpenseCategoryService.cs",
               "RelativeToolTip": "ReimbursementTrackerApp\\Services\\ExpenseCategoryService.cs",
-              "ViewState": "AgIAAEIAAAAAAAAAAAAiwGQAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAGQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-23T05:21:19.571Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 8,
               "Title": "AuthenticationService.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\AuthenticationService.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\AuthenticationService.cs",
               "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\AuthenticationService.cs",
               "RelativeToolTip": "ReimbursementTrackerApp\\Services\\AuthenticationService.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAmwEIAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAwEIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-22T11:55:44.525Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 9,
               "Title": "AuditLogService.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\AuditLogService.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\AuditLogService.cs",
               "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\AuditLogService.cs",
               "RelativeToolTip": "ReimbursementTrackerApp\\Services\\AuditLogService.cs",
-              "ViewState": "AgIAAGAAAAAAAAAAAAAiwIIAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAAALEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-23T16:45:10.994Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 10,
               "Title": "AuditLogActionFilter.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\AuditLogActionFilter.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\AuditLogActionFilter.cs",
               "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\AuditLogActionFilter.cs",
               "RelativeToolTip": "ReimbursementTrackerApp\\Services\\AuditLogActionFilter.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAmwDIAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAwDsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-23T16:57:22.612Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 11,
               "Title": "ApprovalService.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\ApprovalService.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Services\\ApprovalService.cs",
               "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Services\\ApprovalService.cs",
               "RelativeToolTip": "ReimbursementTrackerApp\\Services\\ApprovalService.cs",
-              "ViewState": "AgIAALgAAAAAAAAAAAAmwMQAAAA6AAAAAAAAAA==",
+              "ViewState": "AgIAAGIBAAAAAAAAAAAAwH8BAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-23T10:17:46.3Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Repository.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Repositories\\Repository.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Repositories\\Repository.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Repositories\\Repository.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Repositories\\Repository.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAUwEIAAAABAAAAAAAAAA==",
+              "DocumentIndex": 12,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\PaymentController.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAAJsAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T09:00:25.37Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\User.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\User.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\User.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAuwCcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T06:40:23.037Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Policy.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Policy.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Policy.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Policy.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Policy.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T05:09:21.266Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Payment.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Payment.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Payment.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Payment.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Payment.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAqwB0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T05:09:03.455Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Notification.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Notification.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Notification.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Notification.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Notification.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T05:09:38.13Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ExpenseCategory.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\ExpenseCategory.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\ExpenseCategory.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\ExpenseCategory.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\ExpenseCategory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T05:10:42.894Z",
+              "WhenOpened": "2026-02-23T10:56:47.941Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
-              "Title": "Expense.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Expense.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Expense.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Expense.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Expense.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCcAAAAAAAAAAAAAAA==",
+              "Title": "IAuditLogService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IAuditLogService.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IAuditLogService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IAuditLogService.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IAuditLogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T05:10:22.668Z",
+              "WhenOpened": "2026-02-23T16:44:20.155Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "CategorySeeder.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\CategorySeeder.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\CategorySeeder.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\CategorySeeder.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\CategorySeeder.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAmwC0AAAABAAAAAAAAAA==",
+              "DocumentIndex": 14,
+              "Title": "NotificationController.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\NotificationController.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\NotificationController.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\NotificationController.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\NotificationController.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAJwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-24T16:03:11.225Z",
+              "WhenOpened": "2026-02-23T07:03:23.008Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "AuditLogs.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\AuditLogs.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\AuditLogs.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\AuditLogs.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\AuditLogs.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAkwDQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T05:11:09.926Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Approval.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Approval.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Approval.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Approval.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Approval.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T05:11:29.032Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "CurrencyHelper.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\helper\\CurrencyHelper.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\helper\\CurrencyHelper.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\helper\\CurrencyHelper.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\helper\\CurrencyHelper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T14:20:08.66Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Enum.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Enums\\Enum.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Enums\\Enum.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Enums\\Enum.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Enums\\Enum.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAIwEIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T05:17:28.571Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "TokenPayloadDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\TokenPayloadDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\TokenPayloadDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\TokenPayloadDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\TokenPayloadDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T07:03:06.041Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "ReplyNotificationRequest.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\ReplyNotificationRequest.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\ReplyNotificationRequest.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\ReplyNotificationRequest.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\ReplyNotificationRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T07:19:00.994Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "EmployeeDashboardDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\EmployeeDashboardDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\EmployeeDashboardDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\EmployeeDashboardDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\EmployeeDashboardDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-24T06:03:05.801Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "CreateUserResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateUserResponseDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateUserResponseDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateUserResponseDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateUserResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T09:45:18.787Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "CreateUserRequestDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateUserRequestDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateUserRequestDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateUserRequestDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateUserRequestDto.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAowB0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T09:45:43.065Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "CreatePolicyResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreatePolicyResponseDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreatePolicyResponseDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreatePolicyResponseDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreatePolicyResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T09:57:09.466Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "CreatePaymentResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentResponseDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentResponseDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentResponseDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T09:58:10.969Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "CreatePaymentRequestDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentRequestDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentRequestDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentRequestDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentRequestDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T09:57:45.751Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "CreateNotificationResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationResponseDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationResponseDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationResponseDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T09:58:39.895Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "CreateNotificationRequestDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationRequestDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationRequestDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationRequestDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationRequestDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T09:58:54.408Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "CreateExpenseResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseResponseDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseResponseDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseResponseDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T10:00:06.267Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 13,
               "Title": "CreateExpenseRequestDto.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseRequestDto.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseRequestDto.cs",
               "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseRequestDto.cs",
               "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseRequestDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-22T09:59:48.649Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "CreateExpenseCategoryResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryResponseDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryResponseDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryResponseDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T09:59:23.596Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "CreateExpenseCategoryRequestDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryRequestDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryRequestDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryRequestDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryRequestDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T09:59:37.159Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "CreateAuditLogsResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsResponseDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsResponseDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsResponseDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsResponseDto.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAwCMAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T10:00:38.122Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "CreateAuditLogsRequestDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsRequestDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsRequestDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsRequestDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsRequestDto.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAA3wCMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T10:00:54.503Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "CreateApprovalResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalResponseDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalResponseDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalResponseDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T10:01:10.58Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "CreateApprovalRequestDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalRequestDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalRequestDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalRequestDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalRequestDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T10:01:24.118Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "CompletePaymentRequestDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CompletePaymentRequestDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CompletePaymentRequestDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CompletePaymentRequestDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CompletePaymentRequestDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T13:15:39.668Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "CheckUserResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CheckUserResponseDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CheckUserResponseDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CheckUserResponseDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CheckUserResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-21T15:19:19.051Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "CheckUserRequestDto.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CheckUserRequestDto.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CheckUserRequestDto.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CheckUserRequestDto.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CheckUserRequestDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-21T15:19:46.163Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "PaginationParams.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Common\\PaginationParams.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Common\\PaginationParams.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Common\\PaginationParams.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Common\\PaginationParams.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T07:08:18.742Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "PagedResponse.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Common\\PagedResponse.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Common\\PagedResponse.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Common\\PagedResponse.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Common\\PagedResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T07:08:58.521Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "IUserService.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IUserService.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IUserService.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IUserService.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IUserService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-21T15:18:38.319Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
-              "Title": "ITokenService.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\ITokenService.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\ITokenService.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\ITokenService.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\ITokenService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T06:33:43.137Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 51,
-              "Title": "IRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IRepository.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IRepository.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IRepository.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T07:10:02.258Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 52,
-              "Title": "IPolicyService.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IPolicyService.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IPolicyService.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IPolicyService.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IPolicyService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T09:55:12.876Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 15,
               "Title": "IPaymentService.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IPaymentService.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IPaymentService.cs",
@@ -1084,85 +609,280 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
-              "Title": "IPasswordService.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IPasswordService.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IPasswordService.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IPasswordService.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IPasswordService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 22,
+              "Title": "AuditLogs.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\AuditLogs.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\AuditLogs.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\AuditLogs.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\AuditLogs.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA0wDQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T06:23:59.248Z",
+              "WhenOpened": "2026-02-20T05:11:09.926Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 16,
               "Title": "INotificationService.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\INotificationService.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\INotificationService.cs",
               "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\INotificationService.cs",
               "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\INotificationService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-23T07:02:28.917Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 17,
+              "Title": "CreateNotificationRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationRequestDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationRequestDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationRequestDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T09:58:54.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PaginationParams.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Common\\PaginationParams.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Common\\PaginationParams.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Common\\PaginationParams.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Common\\PaginationParams.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T07:08:18.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuditLogController.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\AuditLogController.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\AuditLogController.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\AuditLogController.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\AuditLogController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T16:46:19.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CreateAuditLogsResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsResponseDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsResponseDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsResponseDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsResponseDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:00:38.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateAuditLogsRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsRequestDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsRequestDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsRequestDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateAuditLogsRequestDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAywC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:00:54.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Notification.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Notification.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T05:09:38.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Repositories\\Repository.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Repositories\\Repository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvycAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:00:25.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ExpenseController.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\ExpenseController.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\ExpenseController.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\ExpenseController.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\ExpenseController.cs",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAUwAwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T05:50:03.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
               "Title": "IExpenseService.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IExpenseService.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IExpenseService.cs",
               "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IExpenseService.cs",
               "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IExpenseService.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAowEYAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAuwEYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-23T05:45:07.13Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
-              "Title": "IExpenseCategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IExpenseCategoryService.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IExpenseCategoryService.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IExpenseCategoryService.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IExpenseCategoryService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "DocumentIndex": 27,
+              "Title": "Expense.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Expense.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Expense.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Expense.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Expense.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwCcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T05:41:47.319Z",
+              "WhenOpened": "2026-02-20T05:10:22.668Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
-              "Title": "IAuthService.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IAuthService.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IAuthService.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IAuthService.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IAuthService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "DocumentIndex": 28,
+              "Title": "CreateExpenseResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseResponseDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseResponseDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseResponseDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T11:54:09.595Z",
+              "WhenOpened": "2026-02-22T10:00:06.267Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
-              "Title": "IAuditLogService.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IAuditLogService.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IAuditLogService.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IAuditLogService.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IAuditLogService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 30,
+              "Title": "CategorySeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\CategorySeeder.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\CategorySeeder.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\CategorySeeder.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\CategorySeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T16:44:20.155Z",
+              "WhenOpened": "2026-02-24T16:03:11.225Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 32,
+              "Title": "CreatePaymentRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentRequestDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentRequestDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentRequestDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T09:57:45.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Payment.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T05:09:03.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ApprovalController.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\ApprovalController.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\ApprovalController.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\ApprovalController.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\ApprovalController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:18:11.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CreatePaymentResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentResponseDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentResponseDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentResponseDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreatePaymentResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T09:58:10.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ReimbursementTrackerApp.csproj",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj",
+              "RelativeToolTip": "ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-19T06:18:53.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\appsettings.json",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\appsettings.json",
+              "RelativeToolTip": "ReimbursementTrackerApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-22T05:38:20.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\UserController.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAFgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T04:23:28.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
               "Title": "IApprovalService.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IApprovalService.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IApprovalService.cs",
@@ -1175,7 +895,382 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:18:38.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ApprovalService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\AppData\\Local\\Temp\\f0591cea-2b3a-46db-99b7-703ac2db96f4_files.zip.6f4\\ApprovalService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\f0591cea-2b3a-46db-99b7-703ac2db96f4_files.zip.6f4\\ApprovalService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\AppData\\Local\\Temp\\f0591cea-2b3a-46db-99b7-703ac2db96f4_files.zip.6f4\\ApprovalService.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\f0591cea-2b3a-46db-99b7-703ac2db96f4_files.zip.6f4\\ApprovalService.cs [Read Only]",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T16:52:50.709Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "service-logging-changes.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\Downloads\\service-logging-changes.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\service-logging-changes.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\Downloads\\service-logging-changes.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\service-logging-changes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T16:54:55.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Approval.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Approval.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Approval.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Approval.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Approval.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T05:11:29.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Program.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Program.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Program.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAmwLMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T05:40:59.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\User.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\User.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:40:23.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Policy.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Policy.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Policy.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Policy.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Policy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T05:09:21.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ExpenseCategory.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\ExpenseCategory.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\ExpenseCategory.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\ExpenseCategory.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\ExpenseCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T05:10:42.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CurrencyHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\helper\\CurrencyHelper.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\helper\\CurrencyHelper.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\helper\\CurrencyHelper.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\helper\\CurrencyHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T14:20:08.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Enum.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Enums\\Enum.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Enums\\Enum.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Enums\\Enum.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Enums\\Enum.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T05:17:28.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "TokenPayloadDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\TokenPayloadDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\TokenPayloadDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\TokenPayloadDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\TokenPayloadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T07:03:06.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ReplyNotificationRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\ReplyNotificationRequest.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\ReplyNotificationRequest.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\ReplyNotificationRequest.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\ReplyNotificationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T07:19:00.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "EmployeeDashboardDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\EmployeeDashboardDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\EmployeeDashboardDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\EmployeeDashboardDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\EmployeeDashboardDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T06:03:05.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CreateUserResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateUserResponseDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateUserResponseDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateUserResponseDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateUserResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T09:45:18.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CreateUserRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateUserRequestDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateUserRequestDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateUserRequestDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateUserRequestDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T09:45:43.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "CreatePolicyResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreatePolicyResponseDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreatePolicyResponseDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreatePolicyResponseDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreatePolicyResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T09:57:09.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CreateNotificationResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationResponseDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationResponseDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationResponseDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateNotificationResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T09:58:39.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CreateExpenseCategoryResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryResponseDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryResponseDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryResponseDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T09:59:23.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CreateExpenseCategoryRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryRequestDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryRequestDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryRequestDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateExpenseCategoryRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T09:59:37.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "CreateApprovalResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalResponseDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalResponseDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalResponseDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:01:10.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "CreateApprovalRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalRequestDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalRequestDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalRequestDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CreateApprovalRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:01:24.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "CompletePaymentRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CompletePaymentRequestDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CompletePaymentRequestDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CompletePaymentRequestDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CompletePaymentRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T13:15:39.668Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 61,
+              "Title": "CheckUserResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CheckUserResponseDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CheckUserResponseDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CheckUserResponseDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CheckUserResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:19:19.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "CheckUserRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CheckUserRequestDto.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\DTOs\\CheckUserRequestDto.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\DTOs\\CheckUserRequestDto.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\DTOs\\CheckUserRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:19:46.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "PagedResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Common\\PagedResponse.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Models\\Common\\PagedResponse.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Models\\Common\\PagedResponse.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Models\\Common\\PagedResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T07:08:58.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\ITokenService.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\ITokenService.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:33:43.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T07:10:02.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "IPolicyService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IPolicyService.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IPolicyService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IPolicyService.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IPolicyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T09:55:12.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "IPasswordService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IPasswordService.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IPasswordService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IPasswordService.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IPasswordService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:23:59.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "IExpenseCategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IExpenseCategoryService.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IExpenseCategoryService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IExpenseCategoryService.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IExpenseCategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T05:41:47.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "ReimbursementTrackerApp\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T11:54:09.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
               "Title": "UnAuthorizedException.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Exceptions\\UnAuthorizedException.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Exceptions\\UnAuthorizedException.cs",
@@ -1183,12 +1278,11 @@
               "RelativeToolTip": "ReimbursementTrackerApp\\Exceptions\\UnAuthorizedException.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-21T15:23:00.967Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-21T15:23:00.967Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 71,
               "Title": "BadRequestException.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Exceptions\\BadRequestException.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Exceptions\\BadRequestException.cs",
@@ -1196,25 +1290,11 @@
               "RelativeToolTip": "ReimbursementTrackerApp\\Exceptions\\BadRequestException.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-24T11:01:12.584Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-24T11:01:12.584Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
-              "Title": "UserController.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\UserController.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\UserController.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\UserController.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\UserController.cs",
-              "ViewState": "AgIAAD4AAAAAAAAAAAAcwF8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T04:23:28.109Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 72,
               "Title": "PolicyController.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\PolicyController.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\PolicyController.cs",
@@ -1222,51 +1302,11 @@
               "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\PolicyController.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAUwCoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-24T07:28:50.465Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-24T07:28:50.465Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
-              "Title": "PaymentController.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\PaymentController.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\PaymentController.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\PaymentController.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\PaymentController.cs",
-              "ViewState": "AgIAADsAAAAAAAAAAAAiwF0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T10:56:47.941Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 66,
-              "Title": "NotificationController.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\NotificationController.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\NotificationController.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\NotificationController.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\NotificationController.cs",
-              "ViewState": "AgIAAGcAAAAAAAAAAAAiwIkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T07:03:23.008Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 67,
-              "Title": "ExpenseController.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\ExpenseController.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\ExpenseController.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\ExpenseController.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\ExpenseController.cs",
-              "ViewState": "AgIAAN8AAAAAAAAAAAAcwAABAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T05:50:03.957Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 73,
               "Title": "ExpenseCategoryController.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\ExpenseCategoryController.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\ExpenseCategoryController.cs",
@@ -1274,12 +1314,11 @@
               "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\ExpenseCategoryController.cs",
               "ViewState": "AgIAACMAAAAAAAAAAAAcwEQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T05:21:53.381Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-23T05:21:53.381Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 74,
               "Title": "AuthController.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\AuthController.cs",
@@ -1287,38 +1326,11 @@
               "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\AuthController.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAUwCYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T04:24:32.585Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-23T04:24:32.585Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
-              "Title": "AuditLogController.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\AuditLogController.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\AuditLogController.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\AuditLogController.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\AuditLogController.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAiwFYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T16:46:19.967Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 71,
-              "Title": "ApprovalController.cs",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\ApprovalController.cs",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Controllers\\ApprovalController.cs",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Controllers\\ApprovalController.cs",
-              "RelativeToolTip": "ReimbursementTrackerApp\\Controllers\\ApprovalController.cs",
-              "ViewState": "AgIAAD4AAAAAAAAAAAAiwGAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T10:18:11.874Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 75,
               "Title": "ReimbursementContext.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Contexts\\ReimbursementContext.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Contexts\\ReimbursementContext.cs",
@@ -1326,12 +1338,11 @@
               "RelativeToolTip": "ReimbursementTrackerApp\\Contexts\\ReimbursementContext.cs",
               "ViewState": "AgIAAMAAAAAAAAAAAAAmwOMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T06:30:21.973Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-20T06:30:21.973Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 76,
               "Title": "ReimbursementTest.csproj",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTest\\ReimbursementTest.csproj",
               "RelativeDocumentMoniker": "ReimbursementTest\\ReimbursementTest.csproj",
@@ -1339,23 +1350,12 @@
               "RelativeToolTip": "ReimbursementTest\\ReimbursementTest.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-01T14:26:48.391Z"
+              "WhenOpened": "2026-03-01T14:26:48.391Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 74,
-              "Title": "ReimbursementTrackerApp.csproj",
-              "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj",
-              "RelativeDocumentMoniker": "ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj",
-              "ToolTip": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj",
-              "RelativeToolTip": "ReimbursementTrackerApp\\ReimbursementTrackerApp.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-02-19T06:18:53.358Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 75,
+              "DocumentIndex": 77,
               "Title": "20260316161442_Reimbursement.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Migrations\\20260316161442_Reimbursement.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Migrations\\20260316161442_Reimbursement.cs",
@@ -1367,7 +1367,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 86,
+              "DocumentIndex": 88,
               "Title": "ExpenseCategoryServiceTest.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTest\\ExpenseCategoryServiceTest.cs",
               "RelativeDocumentMoniker": "ReimbursementTest\\ExpenseCategoryServiceTest.cs",
@@ -1379,7 +1379,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 87,
+              "DocumentIndex": 89,
               "Title": "ExpenseServiceTest.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTest\\ExpenseServiceTest.cs",
               "RelativeDocumentMoniker": "ReimbursementTest\\ExpenseServiceTest.cs",
@@ -1391,7 +1391,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 76,
+              "DocumentIndex": 78,
               "Title": "20260306182824_ReimbursementApp.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Migrations\\20260306182824_ReimbursementApp.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Migrations\\20260306182824_ReimbursementApp.cs",
@@ -1403,7 +1403,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 88,
+              "DocumentIndex": 90,
               "Title": "ApprovalServiceTest.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTest\\ApprovalServiceTest.cs",
               "RelativeDocumentMoniker": "ReimbursementTest\\ApprovalServiceTest.cs",
@@ -1415,7 +1415,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 89,
+              "DocumentIndex": 91,
               "Title": "PaymentServiceTest.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTest\\PaymentServiceTest.cs",
               "RelativeDocumentMoniker": "ReimbursementTest\\PaymentServiceTest.cs",
@@ -1427,7 +1427,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 90,
+              "DocumentIndex": 92,
               "Title": "PolicyServiceTest.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTest\\PolicyServiceTest.cs",
               "RelativeDocumentMoniker": "ReimbursementTest\\PolicyServiceTest.cs",
@@ -1439,7 +1439,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 91,
+              "DocumentIndex": 93,
               "Title": "ReimbursementTrackerApp.http",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\ReimbursementTrackerApp.http",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\ReimbursementTrackerApp.http",
@@ -1451,7 +1451,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 77,
+              "DocumentIndex": 79,
               "Title": "20260301080552_Reimbursement.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Migrations\\20260301080552_Reimbursement.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Migrations\\20260301080552_Reimbursement.cs",
@@ -1462,7 +1462,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 78,
+              "DocumentIndex": 80,
               "Title": "20260301075711_Reimbursement.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Migrations\\20260301075711_Reimbursement.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Migrations\\20260301075711_Reimbursement.cs",
@@ -1473,7 +1473,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 79,
+              "DocumentIndex": 81,
               "Title": "20260301074708_Reimbursement.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Migrations\\20260301074708_Reimbursement.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Migrations\\20260301074708_Reimbursement.cs",
@@ -1484,7 +1484,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 80,
+              "DocumentIndex": 82,
               "Title": "20260226104441_Reimbursement.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Migrations\\20260226104441_Reimbursement.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Migrations\\20260226104441_Reimbursement.cs",
@@ -1495,7 +1495,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 81,
+              "DocumentIndex": 83,
               "Title": "20260224164615_Reimbursement.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Migrations\\20260224164615_Reimbursement.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Migrations\\20260224164615_Reimbursement.cs",
@@ -1506,7 +1506,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 82,
+              "DocumentIndex": 84,
               "Title": "20260224041903_Reimbursement.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Migrations\\20260224041903_Reimbursement.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Migrations\\20260224041903_Reimbursement.cs",
@@ -1517,7 +1517,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 84,
+              "DocumentIndex": 86,
               "Title": "20260222092408_Reimbursement.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Migrations\\20260222092408_Reimbursement.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Migrations\\20260222092408_Reimbursement.cs",
@@ -1528,7 +1528,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 83,
+              "DocumentIndex": 85,
               "Title": "20260222092718_Reimbursement.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Migrations\\20260222092718_Reimbursement.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Migrations\\20260222092718_Reimbursement.cs",
@@ -1539,7 +1539,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 85,
+              "DocumentIndex": 87,
               "Title": "20260222073448_Firstapp.cs",
               "DocumentMoniker": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\INDHU\\ReimbursementTrackerSolution\\ReimbursementTrackerApp\\Migrations\\20260222073448_Firstapp.cs",
               "RelativeDocumentMoniker": "ReimbursementTrackerApp\\Migrations\\20260222073448_Firstapp.cs",

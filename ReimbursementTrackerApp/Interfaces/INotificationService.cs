@@ -1,4 +1,19 @@
 ﻿
+//using ReimbursementTrackerApp.Models.DTOs;
+
+//namespace ReimbursementTrackerApp.Interfaces
+//{
+//    public interface INotificationService
+//    {
+//        Task<CreateNotificationResponseDto> CreateNotification(CreateNotificationRequestDto request);
+
+//        Task<IEnumerable<CreateNotificationResponseDto>> GetNotificationsByUser(string userId);
+
+//        // Add this method for employee reply
+//        Task<CreateNotificationResponseDto?> ReplyNotification(ReplyNotificationRequestDto request, string employeeId);
+
+//    }
+//}
 using ReimbursementTrackerApp.Models.DTOs;
 
 namespace ReimbursementTrackerApp.Interfaces
@@ -9,8 +24,9 @@ namespace ReimbursementTrackerApp.Interfaces
 
         Task<IEnumerable<CreateNotificationResponseDto>> GetNotificationsByUser(string userId);
 
-        // Add this method for employee reply
         Task<CreateNotificationResponseDto?> ReplyNotification(ReplyNotificationRequestDto request, string employeeId);
 
+        // ✅ NEW — was missing, fixes the broken MarkAsRead controller endpoint
+        Task<CreateNotificationResponseDto?> MarkAsRead(string notificationId, string userId);
     }
 }

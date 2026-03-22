@@ -73,23 +73,23 @@ namespace ReimbursementTrackerApp.Controllers
             var users = await _userService.GetAllUsers(paginationParams);
             return Ok(users);
         }
-       //EmployeeDashboard dashboard
-        [HttpGet("dashboard")]
-        [Authorize(Roles = "Employee")]
-        public async Task<IActionResult> GetDashboard()
-        {
+       ////EmployeeDashboard dashboard
+       // [HttpGet("dashboard")]
+       // [Authorize(Roles = "Employee")]
+       // public async Task<IActionResult> GetDashboard()
+       // {
             
-            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+       //     var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
 
-            if (string.IsNullOrWhiteSpace(userId))
-                return Unauthorized();
+       //     if (string.IsNullOrWhiteSpace(userId))
+       //         return Unauthorized();
 
-            var result = await _userService.GetEmployeeDashboard(userId);
+       //     var result = await _userService.GetEmployeeDashboard(userId);
 
-            if (result == null)
-                return NotFound("User not found");
+       //     if (result == null)
+       //         return NotFound("User not found");
 
-            return Ok(result);
-        }
+       //     return Ok(result);
+       // }
     }
 }

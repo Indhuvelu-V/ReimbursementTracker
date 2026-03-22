@@ -16,25 +16,14 @@
         "Name": "PageSize",
         "Type": "System.Int32",
         "IsRequired": false
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "ReimbursementTrackerApp.Controllers.ApprovalController",
-    "Method": "FinanceApproval",
-    "RelativePath": "api/Approval/finance",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
+      },
       {
-        "Name": "expenseId",
+        "Name": "FromDate",
         "Type": "System.String",
         "IsRequired": false
       },
       {
-        "Name": "financeId",
+        "Name": "ToDate",
         "Type": "System.String",
         "IsRequired": false
       }
@@ -216,6 +205,16 @@
         "Name": "PageSize",
         "Type": "System.Int32",
         "IsRequired": false
+      },
+      {
+        "Name": "FromDate",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ToDate",
+        "Type": "System.String",
+        "IsRequired": false
       }
     ],
     "ReturnTypes": []
@@ -263,16 +262,6 @@
   },
   {
     "ContainingType": "ReimbursementTrackerApp.Controllers.ExpenseController",
-    "Method": "GetMyExpenses",
-    "RelativePath": "api/Expense/my",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "ReimbursementTrackerApp.Controllers.ExpenseController",
     "Method": "SubmitExpense",
     "RelativePath": "api/Expense/Submit/{expenseId}",
     "HttpMethod": "POST",
@@ -285,6 +274,16 @@
         "IsRequired": true
       }
     ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ReimbursementTrackerApp.Controllers.ExpenseController",
+    "Method": "GetMyExpenses",
+    "RelativePath": "api/Expense/userexpenses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
     "ReturnTypes": []
   },
   {
@@ -331,8 +330,34 @@
   },
   {
     "ContainingType": "ReimbursementTrackerApp.Controllers.NotificationController",
+    "Method": "CreateNotification",
+    "RelativePath": "api/Notification/AllUsersCreate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ReimbursementTrackerApp.Models.DTOs.CreateNotificationRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ReimbursementTrackerApp.Controllers.NotificationController",
     "Method": "GetMyNotifications",
-    "RelativePath": "api/Notification/employee",
+    "RelativePath": "api/Notification/GetMyNotifications",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ReimbursementTrackerApp.Controllers.NotificationController",
+    "Method": "GetMyNotificationsLegacy",
+    "RelativePath": "api/Notification/GetUsersNotifications",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -342,7 +367,7 @@
   {
     "ContainingType": "ReimbursementTrackerApp.Controllers.NotificationController",
     "Method": "MarkAsRead",
-    "RelativePath": "api/Notification/employee/read/{notificationId}",
+    "RelativePath": "api/Notification/Users/read/{notificationId}",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
@@ -358,7 +383,7 @@
   {
     "ContainingType": "ReimbursementTrackerApp.Controllers.NotificationController",
     "Method": "ReplyNotification",
-    "RelativePath": "api/Notification/employee/reply",
+    "RelativePath": "api/Notification/Users/reply",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
@@ -366,22 +391,6 @@
       {
         "Name": "request",
         "Type": "ReimbursementTrackerApp.Models.DTOs.ReplyNotificationRequestDto",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "ReimbursementTrackerApp.Controllers.NotificationController",
-    "Method": "CreateNotification",
-    "RelativePath": "api/Notification/manager",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "request",
-        "Type": "ReimbursementTrackerApp.Models.DTOs.CreateNotificationRequestDto",
         "IsRequired": true
       }
     ],
@@ -403,6 +412,16 @@
       {
         "Name": "PageSize",
         "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "FromDate",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ToDate",
+        "Type": "System.String",
         "IsRequired": false
       }
     ],
@@ -488,18 +507,18 @@
         "Name": "PageSize",
         "Type": "System.Int32",
         "IsRequired": false
+      },
+      {
+        "Name": "FromDate",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ToDate",
+        "Type": "System.String",
+        "IsRequired": false
       }
     ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "ReimbursementTrackerApp.Controllers.UsersController",
-    "Method": "GetDashboard",
-    "RelativePath": "api/Users/dashboard",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
     "ReturnTypes": []
   },
   {

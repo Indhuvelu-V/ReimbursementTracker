@@ -74,7 +74,9 @@ namespace ReimbursementTrackerApp.Services
                 OldAmount = log.OldAmount,
                 DocumentUrls = log.DocumentUrls,
                 OldDocumentUrls = log.OldDocumentUrls,
-                Date = log.Date,
+                //Date = log.Date,
+                Date = DateTime.UtcNow ,  // ✅ FIXED
+
                 Description = $"Action performed: {log.Action}"
             };
         }
@@ -83,12 +85,56 @@ namespace ReimbursementTrackerApp.Services
         public async Task<PagedResponse<CreateAuditLogsResponseDto>> GetAllLogs(PaginationParams paginationParams)
         {
             var allLogs = await _auditLogRepo.GetAllAsync();
-            var totalRecords = allLogs?.Count() ?? 0;
+            var logList = allLogs?.ToList() ?? new List<AuditLog>();
 
-            var logs = allLogs?
+            // Parse date filter if provided
+            DateTime? from = null;
+            DateTime? to = null;
+
+            if (!string.IsNullOrEmpty(paginationParams.FromDate))
+                from = DateTime.Parse(paginationParams.FromDate).Date; // start of day
+
+            if (!string.IsNullOrEmpty(paginationParams.ToDate))
+                to = DateTime.Parse(paginationParams.ToDate).Date.AddDays(1).AddTicks(-1); // end of day
+
+            var filteredLogs = logList
+                .Where(l =>
+                    !string.IsNullOrEmpty(l.Action) &&
+                    !l.Action.ToLower().Contains("get") &&
+                    !l.Action.ToLower().Contains("fetch") &&
+                    !l.Action.ToLower().Contains("view") &&
+                    (from == null || l.Date >= from) &&
+                    (to == null || l.Date <= to)
+                )
+                .ToList();
+            //DateTime? from = null;
+            //DateTime? to = null;
+            //if (!string.IsNullOrEmpty(paginationParams.FromDate))
+            //    from = DateTime.Parse(paginationParams.FromDate).ToUniversalTime();
+            //if (!string.IsNullOrEmpty(paginationParams.ToDate))
+            //    to = DateTime.Parse(paginationParams.ToDate).ToUniversalTime();
+
+            //// Filter logs: exclude "get/fetch/view" and apply date range
+            //var filteredLogs = logList
+            //    .Where(l =>
+            //        !string.IsNullOrEmpty(l.Action) &&
+            //        !l.Action.ToLower().Contains("get") &&
+            //        !l.Action.ToLower().Contains("fetch") &&
+            //        !l.Action.ToLower().Contains("view") &&
+            //        (!from.HasValue || l.Date >= from.Value) &&
+            //        (!to.HasValue || l.Date <= to.Value)
+            //    )
+            //    .ToList();
+
+            var totalRecords = filteredLogs.Count;
+
+            var pageNumber = paginationParams.PageNumber < 1 ? 1 : paginationParams.PageNumber;
+            var pageSize = paginationParams.PageSize < 1 ? 10 : paginationParams.PageSize;
+
+            var pagedLogs = filteredLogs
                 .OrderByDescending(l => l.Date)
-                .Skip((paginationParams.PageNumber - 1) * paginationParams.PageSize)
-                .Take(paginationParams.PageSize)
+                .Skip((pageNumber - 1) * pageSize)
+                .Take(pageSize)
                 .Select(log => new CreateAuditLogsResponseDto
                 {
                     LogId = log.LogId,
@@ -101,18 +147,19 @@ namespace ReimbursementTrackerApp.Services
                     OldAmount = log.OldAmount,
                     DocumentUrls = log.DocumentUrls,
                     OldDocumentUrls = log.OldDocumentUrls,
-                    Date = log.Date,
+                    Date = DateTime.SpecifyKind(log.Date, DateTimeKind.Utc),
                     Description = $"Action performed: {log.Action}"
                 })
                 .ToList();
 
             return new PagedResponse<CreateAuditLogsResponseDto>(
-                logs ?? new List<CreateAuditLogsResponseDto>(),
+                pagedLogs,
                 totalRecords,
-                paginationParams.PageNumber,
-                paginationParams.PageSize
+                pageNumber,
+                pageSize
             );
         }
+       
 
         // Delete a log (only Admin role)
         public async Task<bool> DeleteLog(string logId)

@@ -12,5 +12,7 @@
         public string ReferenceNo { get; set; } = string.Empty;
         public DateTime PaymentDate { get; set; } = DateTime.Now;
         public string? AmountInRupees { get; set; } // For Rupees format
+        public string ExpenseId { get; set; } = string.Empty;
+
     }
 }

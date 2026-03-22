@@ -12,5 +12,9 @@
             get => _pageSize;
             set => _pageSize = value > MaxPageSize ? MaxPageSize : value;
         }
+
+        // Add these two for date filtering
+        public string? FromDate { get; set; }
+        public string? ToDate { get; set; }
     }
 }

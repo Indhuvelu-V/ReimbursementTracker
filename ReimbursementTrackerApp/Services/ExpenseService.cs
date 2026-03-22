@@ -213,24 +213,42 @@ namespace ReimbursementTrackerApp.Services
                 data, total, paginationParams.PageNumber, paginationParams.PageSize);
         }
 
-        // =====================================================
-        // GET MY EXPENSES (EMPLOYEE ONLY)
-        // =====================================================
+        //// =====================================================
+        //// GET MY EXPENSES (User)
+        //// =====================================================
+
         public async Task<List<CreateExpenseResponseDto>> GetMyExpenses()
         {
             var (userId, userName, role) = GetUserFromToken();
 
-            // 🔒 Only Employee should use this
-            if (role != UserRole.Employee)
-                throw new UnauthorizedAccessException("Only employees can access their expenses.");
-
+            // ✅ No role restriction — every logged-in user can access THEIR data only
             var expenses = await _expenseRepo.GetAllAsync() ?? new List<Expense>();
 
             return expenses
-                .Where(e => e.UserId == userId)
+                .Where(e => e.UserId == userId) // 🔒 user-level filtering
                 .Select(MapToDto)
                 .ToList();
         }
+
+        /// <param name="expenseId"></param>
+        /// <returns></returns>
+        /// <exception cref="KeyNotFoundException"></exception>
+        /// <exception cref="InvalidOperationException"></exception>
+        //public async Task<List<CreateExpenseResponseDto>> GetMyExpenses()
+        //{
+        //    var (userId, userName, role) = GetUserFromToken();
+
+        //    // 🔒 Only Employee should use this
+        //    if (role != UserRole.Employee)
+        //        throw new UnauthorizedAccessException("Only employees can access their expenses.");
+
+        //    var expenses = await _expenseRepo.GetAllAsync() ?? new List<Expense>();
+
+        //    return expenses
+        //        .Where(e => e.UserId == userId)
+        //        .Select(MapToDto)
+        //        .ToList();
+        //}
 
         // =====================================================
         // SUBMIT

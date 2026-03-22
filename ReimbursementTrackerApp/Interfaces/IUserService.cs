@@ -9,7 +9,7 @@ namespace ReimbursementTrackerApp.Interfaces
         Task<CreateUserResponseDto?> CreateUser(CreateUserRequestDto request);
         Task<CreateUserResponseDto?> GetUserById(string userId);
        
-        Task<EmployeeDashboardDto?> GetEmployeeDashboard(string userId);
+        //Task<EmployeeDashboardDto?> GetEmployeeDashboard(string userId);
         Task<PagedResponse<CreateUserResponseDto>> GetAllUsers(PaginationParams paginationParams);
 
     }
