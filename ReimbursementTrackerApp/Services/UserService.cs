@@ -31,7 +31,7 @@ namespace ReimbursementTrackerApp.Services
         {
             var users = await _userRepo.GetAllAsync();
             var existingUser = users.FirstOrDefault(u => u.UserId == request.UserId);
-      
+
 
             if (existingUser != null)
                 throw new InvalidOperationException("User already exists.");
@@ -75,7 +75,10 @@ namespace ReimbursementTrackerApp.Services
             // 🔹 Audit Log
             await _auditLogService.CreateLog(new CreateAuditLogsRequestDto
             {
-                Action = $"Created User {user.UserId}"
+                Action = $"Created User {user.UserId}",
+                UserId = user.UserId,
+                UserName = user.UserName,
+                Role = user.Role
             });
 
             return new CreateUserResponseDto
@@ -160,6 +163,6 @@ namespace ReimbursementTrackerApp.Services
             }
         }
 
-       
+
     }
 }

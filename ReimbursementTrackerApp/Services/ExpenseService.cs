@@ -1,5 +1,4 @@
 ﻿
-
 using Microsoft.AspNetCore.Http;
 using ReimbursementTrackerApp.Interfaces;
 using ReimbursementTrackerApp.Models;
@@ -51,10 +50,38 @@ namespace ReimbursementTrackerApp.Services
 
         // =====================================================
         // CREATE EXPENSE
+        
         // =====================================================
         public async Task<CreateExpenseResponseDto?> CreateExpense(CreateExpenseRequestDto request)
         {
             var (userId, userName, role) = GetUserFromToken();
+
+            var today = DateTime.UtcNow;
+            var monthStart = new DateTime(today.Year, today.Month, 1);
+            var monthEnd = monthStart.AddMonths(1).AddTicks(-1); // last tick of the month
+
+            // ── RULE 1: current-month date only ──────────────────────────────
+            if (request.ExpenseDate < monthStart || request.ExpenseDate > monthEnd)
+                throw new InvalidOperationException(
+                    $"Expense date must be within the current month " +
+                    $"({monthStart:dd MMM yyyy} – {monthEnd:dd MMM yyyy}). " +
+                    $"You cannot create expenses for past or future months.");
+            // ─────────────────────────────────────────────────────────────────
+
+            // ── RULE 2: one active expense per current month ──────────────────
+            var allExpenses = await _expenseRepo.GetAllAsync() ?? new List<Expense>();
+
+            var alreadyExists = allExpenses.Any(e =>
+                e.UserId == userId &&
+                e.ExpenseDate >= monthStart &&
+                e.ExpenseDate <= monthEnd &&
+                e.Status != ExpenseStatus.Rejected); // Rejected → allowed to recreate
+
+            if (alreadyExists)
+                throw new InvalidOperationException(
+                    $"You have already submitted an expense for " +
+                    $"{today:MMMM yyyy}. Only one expense is allowed per month.");
+            // ─────────────────────────────────────────────────────────────────
 
             var category = await _categoryRepo.GetByIdAsync(request.CategoryId);
             if (category == null)
@@ -90,7 +117,7 @@ namespace ReimbursementTrackerApp.Services
         }
 
         // =====================================================
-        // UPDATE EXPENSE
+        // UPDATE EXPENSE — unchanged
         // =====================================================
         public async Task<(bool, string, CreateExpenseResponseDto?)> UpdateExpenseSafe(
             string expenseId, CreateExpenseRequestDto dto)
@@ -101,7 +128,6 @@ namespace ReimbursementTrackerApp.Services
             if (existingExpense == null)
                 return (false, "Expense not found.", null);
 
-            // ✅ FIXED
             if (existingExpense.UserId != userId && role != UserRole.Admin)
                 return (false, "Not authorized.", null);
 
@@ -135,7 +161,7 @@ namespace ReimbursementTrackerApp.Services
         }
 
         // =====================================================
-        // DELETE EXPENSE
+        // DELETE EXPENSE — unchanged
         // =====================================================
         public async Task<(bool, string, CreateExpenseResponseDto?)> DeleteExpenseSafe(string expenseId)
         {
@@ -145,7 +171,6 @@ namespace ReimbursementTrackerApp.Services
             if (expense == null)
                 return (false, "Not found", null);
 
-            // ✅ FIXED
             if (expense.UserId != userId && role != UserRole.Admin)
                 return (false, "Not authorized", null);
 
@@ -170,7 +195,7 @@ namespace ReimbursementTrackerApp.Services
         }
 
         // =====================================================
-        // GET BY ID
+        // GET BY ID — unchanged
         // =====================================================
         public async Task<CreateExpenseResponseDto?> GetExpenseById(string expenseId)
         {
@@ -179,7 +204,6 @@ namespace ReimbursementTrackerApp.Services
             var expense = await _expenseRepo.GetByIdAsync(expenseId);
             if (expense == null) return null;
 
-            // ✅ FIXED
             if (role == UserRole.Employee && expense.UserId != userId)
                 return null;
 
@@ -187,7 +211,7 @@ namespace ReimbursementTrackerApp.Services
         }
 
         // =====================================================
-        // GET ALL
+        // GET ALL — unchanged
         // =====================================================
         public async Task<PagedResponse<CreateExpenseResponseDto>> GetAllExpenses(PaginationParams paginationParams)
         {
@@ -197,7 +221,6 @@ namespace ReimbursementTrackerApp.Services
 
             var query = expenses.AsQueryable();
 
-            // ✅ FIXED
             if (role == UserRole.Employee)
                 query = query.Where(e => e.UserId == userId);
 
@@ -213,45 +236,23 @@ namespace ReimbursementTrackerApp.Services
                 data, total, paginationParams.PageNumber, paginationParams.PageSize);
         }
 
-        //// =====================================================
-        //// GET MY EXPENSES (User)
-        //// =====================================================
-
+        // =====================================================
+        // GET MY EXPENSES — unchanged
+        // =====================================================
         public async Task<List<CreateExpenseResponseDto>> GetMyExpenses()
         {
             var (userId, userName, role) = GetUserFromToken();
 
-            // ✅ No role restriction — every logged-in user can access THEIR data only
             var expenses = await _expenseRepo.GetAllAsync() ?? new List<Expense>();
 
             return expenses
-                .Where(e => e.UserId == userId) // 🔒 user-level filtering
+                .Where(e => e.UserId == userId)
                 .Select(MapToDto)
                 .ToList();
         }
 
-        /// <param name="expenseId"></param>
-        /// <returns></returns>
-        /// <exception cref="KeyNotFoundException"></exception>
-        /// <exception cref="InvalidOperationException"></exception>
-        //public async Task<List<CreateExpenseResponseDto>> GetMyExpenses()
-        //{
-        //    var (userId, userName, role) = GetUserFromToken();
-
-        //    // 🔒 Only Employee should use this
-        //    if (role != UserRole.Employee)
-        //        throw new UnauthorizedAccessException("Only employees can access their expenses.");
-
-        //    var expenses = await _expenseRepo.GetAllAsync() ?? new List<Expense>();
-
-        //    return expenses
-        //        .Where(e => e.UserId == userId)
-        //        .Select(MapToDto)
-        //        .ToList();
-        //}
-
         // =====================================================
-        // SUBMIT
+        // SUBMIT — unchanged
         // =====================================================
         public async Task<CreateExpenseResponseDto?> SubmitExpense(string expenseId)
         {
@@ -269,11 +270,10 @@ namespace ReimbursementTrackerApp.Services
 
             return MapToDto(expense);
         }
-     
+
         // =====================================================
-        // MAP
+        // MAP — unchanged
         // =====================================================
-        //CanEdit = e.Status == ExpenseStatus.Draft
         private CreateExpenseResponseDto MapToDto(Expense e)
         {
             var (userId, _, role) = GetUserFromToken();
@@ -288,10 +288,8 @@ namespace ReimbursementTrackerApp.Services
                 ExpenseDate = e.ExpenseDate.ToString("dd-MM-yyyy"),
                 Status = e.Status.ToString(),
                 DocumentUrls = e.DocumentUrls ?? new List<string>(),
-
-                // ✅ FIXED LOGIC
                 CanEdit = (e.UserId == userId || role == UserRole.Admin) &&
-                          (e.Status == ExpenseStatus.Draft || e.Status == ExpenseStatus.Submitted)
+                                 (e.Status == ExpenseStatus.Draft || e.Status == ExpenseStatus.Submitted)
             };
         }
     }

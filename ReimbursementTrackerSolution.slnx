@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="ReimbursementTest/ReimbursementTest.csproj" Id="76214a40-f6ed-4621-b97f-196cdaa26a0c" />
+  <Project Path="ReimbursementTestingApp/ReimbursementTestingApp.csproj" Id="4120a151-8cae-48d7-8f77-a1ebd7d0fdb7" />
   <Project Path="ReimbursementTrackerApp/ReimbursementTrackerApp.csproj" />
 </Solution>

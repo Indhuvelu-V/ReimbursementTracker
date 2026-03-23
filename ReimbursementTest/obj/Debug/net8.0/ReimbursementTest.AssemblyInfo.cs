@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ReimbursementTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+08c123ef0e2de6d4d8d0f3e4cc807db3cad5cba3")]
 [assembly: System.Reflection.AssemblyProductAttribute("ReimbursementTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ReimbursementTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

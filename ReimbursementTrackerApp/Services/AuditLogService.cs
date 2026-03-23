@@ -43,7 +43,27 @@ namespace ReimbursementTrackerApp.Services
         // Create a new audit log
         public async Task<CreateAuditLogsResponseDto> CreateLog(CreateAuditLogsRequestDto request)
         {
-            var (userId, userName, role) = GetUserFromToken();
+            string userId;
+            string userName;
+            UserRole role;
+
+            // ✅ If user info is passed (e.g., REGISTER) → use it
+            if (!string.IsNullOrEmpty(request.UserId) &&
+                !string.IsNullOrEmpty(request.UserName) &&
+                request.Role.HasValue)
+            {
+                userId = request.UserId;
+                userName = request.UserName;
+                role = request.Role.Value;
+            }
+            else
+            {
+                // ✅ Otherwise → use token
+                var tokenData = GetUserFromToken();
+                userId = tokenData.userId;
+                userName = tokenData.userName;
+                role = tokenData.role;
+            }
 
             var log = new AuditLog
             {
@@ -57,7 +77,7 @@ namespace ReimbursementTrackerApp.Services
                 OldAmount = request.OldAmount,
                 DocumentUrls = request.DocumentUrls ?? new List<string>(),
                 OldDocumentUrls = request.OldDocumentUrls ?? new List<string>(),
-                Date = request.Date
+                Date = DateTime.UtcNow
             };
 
             await _auditLogRepo.AddAsync(log);
@@ -74,9 +94,7 @@ namespace ReimbursementTrackerApp.Services
                 OldAmount = log.OldAmount,
                 DocumentUrls = log.DocumentUrls,
                 OldDocumentUrls = log.OldDocumentUrls,
-                //Date = log.Date,
-                Date = DateTime.UtcNow ,  // ✅ FIXED
-
+                Date = log.Date,
                 Description = $"Action performed: {log.Action}"
             };
         }
@@ -87,15 +105,14 @@ namespace ReimbursementTrackerApp.Services
             var allLogs = await _auditLogRepo.GetAllAsync();
             var logList = allLogs?.ToList() ?? new List<AuditLog>();
 
-            // Parse date filter if provided
             DateTime? from = null;
             DateTime? to = null;
 
             if (!string.IsNullOrEmpty(paginationParams.FromDate))
-                from = DateTime.Parse(paginationParams.FromDate).Date; // start of day
+                from = DateTime.Parse(paginationParams.FromDate).Date;
 
             if (!string.IsNullOrEmpty(paginationParams.ToDate))
-                to = DateTime.Parse(paginationParams.ToDate).Date.AddDays(1).AddTicks(-1); // end of day
+                to = DateTime.Parse(paginationParams.ToDate).Date.AddDays(1).AddTicks(-1);
 
             var filteredLogs = logList
                 .Where(l =>
@@ -107,27 +124,8 @@ namespace ReimbursementTrackerApp.Services
                     (to == null || l.Date <= to)
                 )
                 .ToList();
-            //DateTime? from = null;
-            //DateTime? to = null;
-            //if (!string.IsNullOrEmpty(paginationParams.FromDate))
-            //    from = DateTime.Parse(paginationParams.FromDate).ToUniversalTime();
-            //if (!string.IsNullOrEmpty(paginationParams.ToDate))
-            //    to = DateTime.Parse(paginationParams.ToDate).ToUniversalTime();
-
-            //// Filter logs: exclude "get/fetch/view" and apply date range
-            //var filteredLogs = logList
-            //    .Where(l =>
-            //        !string.IsNullOrEmpty(l.Action) &&
-            //        !l.Action.ToLower().Contains("get") &&
-            //        !l.Action.ToLower().Contains("fetch") &&
-            //        !l.Action.ToLower().Contains("view") &&
-            //        (!from.HasValue || l.Date >= from.Value) &&
-            //        (!to.HasValue || l.Date <= to.Value)
-            //    )
-            //    .ToList();
 
             var totalRecords = filteredLogs.Count;
-
             var pageNumber = paginationParams.PageNumber < 1 ? 1 : paginationParams.PageNumber;
             var pageSize = paginationParams.PageSize < 1 ? 10 : paginationParams.PageSize;
 
@@ -149,6 +147,7 @@ namespace ReimbursementTrackerApp.Services
                     OldDocumentUrls = log.OldDocumentUrls,
                     Date = DateTime.SpecifyKind(log.Date, DateTimeKind.Utc),
                     Description = $"Action performed: {log.Action}"
+
                 })
                 .ToList();
 
@@ -159,13 +158,12 @@ namespace ReimbursementTrackerApp.Services
                 pageSize
             );
         }
-       
 
         // Delete a log (only Admin role)
         public async Task<bool> DeleteLog(string logId)
         {
-            var (userId, userName, role) = GetUserFromToken();
-            if (role != UserRole.Admin)
+            var tokenData = GetUserFromToken();
+            if (tokenData.role != UserRole.Admin)
                 throw new UnauthorizedAccessException("Only admins can delete audit logs.");
 
             var log = await _auditLogRepo.GetByIdAsync(logId);

@@ -1,153 +1,6 @@
 ﻿
 
-//using ReimbursementTrackerApp.Interfaces;
-//using ReimbursementTrackerApp.Models;
-//using ReimbursementTrackerApp.Models.DTOs;
-
-//namespace ReimbursementTrackerApp.Services
-//{
-//    public class NotificationService : INotificationService
-//    {
-//        private readonly IRepository<string, Notification> _notificationRepo;
-//        private readonly IAuditLogService _auditLogService;
-
-//        public NotificationService(
-//            IRepository<string, Notification> notificationRepo,
-//            IAuditLogService auditLogService)
-//        {
-//            _notificationRepo = notificationRepo;
-//            _auditLogService = auditLogService;
-//        }
-
-//        // =====================================================
-//        // 🔹 CREATE NOTIFICATION
-//        // =====================================================
-//        public async Task<CreateNotificationResponseDto> CreateNotification(CreateNotificationRequestDto request)
-//        {
-//            try
-//            {
-//                var notification = new Notification
-//                {
-//                    NotificationId = Guid.NewGuid().ToString(),
-//                    UserId = request.UserId,
-//                    Message = request.Message,
-//                    Description = request.Description,
-//                    ReadStatus = "Unread",
-//                    SenderRole = "Manager",
-//                    CreatedAt = DateTime.Now
-//                };
-
-//                await _notificationRepo.AddAsync(notification);
-
-//                // 🔹 Audit Log
-//                await _auditLogService.CreateLog(new CreateAuditLogsRequestDto
-//                {
-//                    Action = $"Notification created for user {request.UserId}",
-//                    Date = DateTime.UtcNow
-//                });
-
-//                return new CreateNotificationResponseDto
-//                {
-//                    NotificationId = notification.NotificationId,
-//                    UserId = notification.UserId,
-//                    Message = notification.Message,
-//                    Description = notification.Description,
-//                    ReadStatus = notification.ReadStatus,
-//                    SenderRole = notification.SenderRole,
-//                    CreatedAt = notification.CreatedAt
-//                };
-//            }
-//            catch (Exception ex)
-//            {
-//                throw new Exception("Unexpected error while creating notification.", ex);
-//            }
-//        }
-
-//        // =====================================================
-//        // 🔹 GET NOTIFICATIONS BY USER
-//        // =====================================================
-//        public async Task<IEnumerable<CreateNotificationResponseDto>> GetNotificationsByUser(string userId)
-//        {
-//            try
-//            {
-//                var notifications = await _notificationRepo.GetAllAsync();
-
-//                var userNotifications = notifications?
-//                    .Where(n => n.UserId == userId)
-//                    .OrderByDescending(n => n.CreatedAt)
-//                    .ToList() ?? new List<Notification>();
-
-//                // 🔹 Audit Log
-//                await _auditLogService.CreateLog(new CreateAuditLogsRequestDto
-//                {
-//                    Action = $"Viewed notifications for user {userId}",
-//                    Date = DateTime.UtcNow
-//                });
-
-//                return userNotifications.Select(n => new CreateNotificationResponseDto
-//                {
-//                    NotificationId = n.NotificationId,
-//                    UserId = n.UserId,
-//                    Message = n.Message,
-//                    Reply = n.Reply,
-//                    Description = n.Description,
-//                    ReadStatus = n.ReadStatus,
-//                    SenderRole = n.SenderRole,
-//                    CreatedAt = n.CreatedAt
-//                });
-//            }
-//            catch (Exception ex)
-//            {
-//                throw new Exception("Unexpected error while fetching notifications.", ex);
-//            }
-//        }
-
-//        // =====================================================
-//        // 🔹 REPLY TO NOTIFICATION
-//        // =====================================================
-//        public async Task<CreateNotificationResponseDto?> ReplyNotification(ReplyNotificationRequestDto request, string employeeId)
-//        {
-//            try
-//            {
-//                var notifications = await _notificationRepo.GetAllAsync();
-
-//                var notification = notifications?
-//                    .FirstOrDefault(n => n.NotificationId == request.NotificationId && n.UserId == employeeId);
-
-//                if (notification == null || notification.SenderRole != "Manager")
-//                    return null;
-
-//                notification.Reply = request.Reply;
-
-//                await _notificationRepo.UpdateAsync(notification.NotificationId, notification);
-
-//                // 🔹 Audit Log
-//                await _auditLogService.CreateLog(new CreateAuditLogsRequestDto
-//                {
-//                    Action = $"Employee {employeeId} replied to notification {notification.NotificationId}",
-//                    Date = DateTime.UtcNow
-//                });
-
-//                return new CreateNotificationResponseDto
-//                {
-//                    NotificationId = notification.NotificationId,
-//                    UserId = notification.UserId,
-//                    Message = notification.Message,
-//                    Reply = notification.Reply,
-//                    Description = notification.Description,
-//                    ReadStatus = notification.ReadStatus,
-//                    SenderRole = notification.SenderRole,
-//                    CreatedAt = notification.CreatedAt
-//                };
-//            }
-//            catch (Exception ex)
-//            {
-//                throw new Exception("Unexpected error while replying to notification.", ex);
-//            }
-//        }
-//    }
-//}
-
+using Microsoft.Extensions.Logging;
 using ReimbursementTrackerApp.Interfaces;
 using ReimbursementTrackerApp.Models.DTOs;
 
@@ -157,22 +10,27 @@ namespace ReimbursementTrackerApp.Services
     {
         private readonly IRepository<string, Notification> _notificationRepo;
         private readonly IAuditLogService _auditLogService;
+        private readonly ILogger<NotificationService> _logger; // Added ILogger
 
         public NotificationService(
             IRepository<string, Notification> notificationRepo,
-            IAuditLogService auditLogService)
+            IAuditLogService auditLogService,
+            ILogger<NotificationService> logger) // Inject ILogger
         {
             _notificationRepo = notificationRepo;
             _auditLogService = auditLogService;
+            _logger = logger;
         }
 
         // =====================================================
         // CREATE NOTIFICATION
-        // SenderRole "Manager"  → manual manager message, reply allowed on frontend
-        // SenderRole "System"   → auto-fired (Approved / Paid), no reply shown
+        // SenderRole "Manager" → manual manager message, reply allowed on frontend
+        // SenderRole "System" → auto-fired (Approved / Paid), no reply shown
         // =====================================================
         public async Task<CreateNotificationResponseDto> CreateNotification(CreateNotificationRequestDto request)
         {
+            _logger.LogInformation("Creating notification for User {UserId} by {SenderRole}", request.UserId, request.SenderRole);
+
             var notification = new Notification
             {
                 NotificationId = Guid.NewGuid().ToString(),
@@ -180,11 +38,12 @@ namespace ReimbursementTrackerApp.Services
                 Message = request.Message,
                 Description = request.Description ?? string.Empty,
                 ReadStatus = "Unread",
-                SenderRole = request.SenderRole ?? "Manager", // ✅ uses value from request
+                SenderRole = request.SenderRole ?? "Manager",
                 CreatedAt = DateTime.UtcNow
             };
 
             await _notificationRepo.AddAsync(notification);
+            _logger.LogInformation("Notification {NotificationId} created successfully for User {UserId}", notification.NotificationId, request.UserId);
 
             // Audit log — wrapped so a log failure never breaks the notification itself
             try
@@ -195,7 +54,10 @@ namespace ReimbursementTrackerApp.Services
                     Date = DateTime.UtcNow
                 });
             }
-            catch { /* swallow audit failure silently */ }
+            catch (Exception ex)
+            {
+                _logger.LogWarning(ex, "Audit log failed for notification {NotificationId}", notification.NotificationId);
+            }
 
             return MapToDto(notification);
         }
@@ -205,12 +67,16 @@ namespace ReimbursementTrackerApp.Services
         // =====================================================
         public async Task<IEnumerable<CreateNotificationResponseDto>> GetNotificationsByUser(string userId)
         {
+            _logger.LogInformation("Fetching notifications for User {UserId}", userId);
+
             var all = await _notificationRepo.GetAllAsync();
 
             var userNotifs = all?
                 .Where(n => n.UserId == userId)
                 .OrderByDescending(n => n.CreatedAt)
                 .ToList() ?? new List<Notification>();
+
+            _logger.LogInformation("Fetched {Count} notifications for User {UserId}", userNotifs.Count, userId);
 
             try
             {
@@ -220,29 +86,36 @@ namespace ReimbursementTrackerApp.Services
                     Date = DateTime.UtcNow
                 });
             }
-            catch { }
+            catch (Exception ex)
+            {
+                _logger.LogWarning(ex, "Audit log failed while fetching notifications for User {UserId}", userId);
+            }
 
             return userNotifs.Select(MapToDto);
         }
 
         // =====================================================
-        // MARK AS READ  ✅ NEW — dedicated method
-        // Replaces the broken controller workaround that set
-        // ReadStatus on the DTO instead of the DB entity.
+        // MARK AS READ
         // =====================================================
         public async Task<CreateNotificationResponseDto?> MarkAsRead(string notificationId, string userId)
         {
-            var all = await _notificationRepo.GetAllAsync();
+            _logger.LogInformation("User {UserId} marking notification {NotificationId} as read", userId, notificationId);
 
+            var all = await _notificationRepo.GetAllAsync();
             var notification = all?.FirstOrDefault(n =>
                 n.NotificationId == notificationId && n.UserId == userId);
 
             if (notification == null)
+            {
+                _logger.LogWarning("Notification {NotificationId} not found for User {UserId}", notificationId, userId);
                 return null;
+            }
 
-            // No-op if already read — avoids unnecessary DB write
             if (notification.ReadStatus == "Read")
+            {
+                _logger.LogInformation("Notification {NotificationId} already marked as read", notificationId);
                 return MapToDto(notification);
+            }
 
             notification.ReadStatus = "Read";
             await _notificationRepo.UpdateAsync(notification.NotificationId, notification);
@@ -255,31 +128,36 @@ namespace ReimbursementTrackerApp.Services
                     Date = DateTime.UtcNow
                 });
             }
-            catch { }
+            catch (Exception ex)
+            {
+                _logger.LogWarning(ex, "Audit log failed while marking notification {NotificationId} as read", notificationId);
+            }
 
             return MapToDto(notification);
         }
 
         // =====================================================
         // REPLY TO NOTIFICATION
-        // Only allowed for Manager-sent notifications (SenderRole == "Manager").
-        // Reply is stored in the existing Notification.Reply column.
-        // Auto-marks as read on successful reply.
+        // Only allowed for Manager-sent notifications
         // =====================================================
         public async Task<CreateNotificationResponseDto?> ReplyNotification(
             ReplyNotificationRequestDto request, string employeeId)
         {
-            var all = await _notificationRepo.GetAllAsync();
+            _logger.LogInformation("User {UserId} replying to notification {NotificationId}", employeeId, request.NotificationId);
 
+            var all = await _notificationRepo.GetAllAsync();
             var notification = all?.FirstOrDefault(n =>
                 n.NotificationId == request.NotificationId && n.UserId == employeeId);
 
-            // Block replies to System-generated notifications
             if (notification == null || notification.SenderRole != "Manager")
+            {
+                _logger.LogWarning("Reply blocked for Notification {NotificationId} by User {UserId} (SenderRole: {SenderRole})",
+                    request.NotificationId, employeeId, notification?.SenderRole);
                 return null;
+            }
 
             notification.Reply = request.Reply;
-            notification.ReadStatus = "Read"; // auto-mark read on reply
+            notification.ReadStatus = "Read";
 
             await _notificationRepo.UpdateAsync(notification.NotificationId, notification);
 
@@ -291,7 +169,12 @@ namespace ReimbursementTrackerApp.Services
                     Date = DateTime.UtcNow
                 });
             }
-            catch { }
+            catch (Exception ex)
+            {
+                _logger.LogWarning(ex, "Audit log failed for reply to notification {NotificationId}", notification.NotificationId);
+            }
+
+            _logger.LogInformation("User {UserId} successfully replied to notification {NotificationId}", employeeId, notification.NotificationId);
 
             return MapToDto(notification);
         }

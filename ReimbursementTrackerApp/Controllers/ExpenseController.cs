@@ -2,6 +2,7 @@
 
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Logging; // ✅ add this
 using ReimbursementTrackerApp.Interfaces;
 using ReimbursementTrackerApp.Models.Common;
 using ReimbursementTrackerApp.Models.DTOs;
@@ -15,90 +16,59 @@ namespace ReimbursementTrackerApp.Controllers
     public class ExpenseController : ControllerBase
     {
         private readonly IExpenseService _service;
+        private readonly ILogger<ExpenseController> _logger; // ✅ logger
 
-        public ExpenseController(IExpenseService service)
+        public ExpenseController(
+            IExpenseService service,
+            ILogger<ExpenseController> logger) // ✅ inject
         {
             _service = service;
+            _logger = logger;
         }
 
         // =====================================================
         // CREATE EXPENSE
         // =====================================================
-       
         [HttpPost("Create")]
         [Authorize(Roles = "Employee,Manager,Finance,Admin")]
+        
+      
         public async Task<IActionResult> CreateExpense([FromForm] CreateExpenseRequestDto request)
         {
             try
             {
-                // -----------------------------
-                // Handle uploaded files
-                // -----------------------------
-                var documentUrls = new List<string>();
-
-                if (request.Documents != null)
-                {
-                    foreach (var file in request.Documents)
-                    {
-                        var fileName = Guid.NewGuid() + Path.GetExtension(file.FileName);
-                        var path = Path.Combine("wwwroot/uploads", fileName);
-
-                        // Ensure uploads folder exists
-                        var dir = Path.GetDirectoryName(path);
-                        if (!string.IsNullOrEmpty(dir) && !Directory.Exists(dir))
-                            Directory.CreateDirectory(dir);
-
-                        using var stream = new FileStream(path, FileMode.Create);
-                        await file.CopyToAsync(stream);
-
-                        documentUrls.Add("/uploads/" + fileName); // store relative URL
-                    }
-                }
-
-                // Assign uploaded file URLs to DTO
-                request.DocumentUrls = documentUrls;
-
-                // Call service; service gets userId, userName, role from JWT itself
-                var expense = await _service.CreateExpense(request);
-
-                return Ok(new
-                {
-                    success = true,
-                    expense
-                });
+                var result = await _service.CreateExpense(request);
+                return Ok(new { success = true, expense = result });
+            }
+            catch (InvalidOperationException ex)
+            {
+                // Covers both:
+                //   • "Expense date must be within the current month …"
+                //   • "You have already submitted an expense for … Only one expense is allowed per month."
+                //   • "Amount exceeds limit for …"
+                return BadRequest(new { success = false, message = ex.Message });
             }
             catch (KeyNotFoundException ex)
             {
                 return NotFound(new { success = false, message = ex.Message });
             }
-            catch (InvalidOperationException ex)
-            {
-                return BadRequest(new { success = false, message = ex.Message });
-            }
-            catch (UnauthorizedAccessException ex)
-            {
-                return Unauthorized(new { success = false, message = ex.Message });
-            }
             catch (Exception ex)
             {
-                return StatusCode(500, new { success = false, message = "Unexpected error", details = ex.Message });
+                return StatusCode(500, new { success = false, message = "An unexpected error occurred.", detail = ex.Message });
             }
         }
-       
 
         // =====================================================
         // UPDATE EXPENSE
         // =====================================================
-       
         [HttpPut("{expenseId}")]
         [Authorize(Roles = "Employee,Manager,Finance,Admin")]
         public async Task<IActionResult> UpdateExpense(string expenseId, [FromForm] CreateExpenseRequestDto dto)
         {
+            _logger.LogInformation("Request to update Expense {ExpenseId}", expenseId);
+
             try
             {
-                // -----------------------------
-                // Handle uploaded files (if any)
-                // -----------------------------
                 var documentUrls = dto.DocumentUrls ?? new List<string>();
 
                 if (dto.Documents != null)
@@ -108,7 +78,6 @@ namespace ReimbursementTrackerApp.Controllers
                         var fileName = Guid.NewGuid() + Path.GetExtension(file.FileName);
                         var path = Path.Combine("wwwroot/uploads", fileName);
 
-                        // Ensure uploads folder exists
                         var dir = Path.GetDirectoryName(path);
                         if (!string.IsNullOrEmpty(dir) && !Directory.Exists(dir))
                             Directory.CreateDirectory(dir);
@@ -116,17 +85,21 @@ namespace ReimbursementTrackerApp.Controllers
                         using var stream = new FileStream(path, FileMode.Create);
                         await file.CopyToAsync(stream);
 
-                        documentUrls.Add("/uploads/" + fileName); // store relative URL
+                        documentUrls.Add("/uploads/" + fileName);
                     }
                 }
 
                 dto.DocumentUrls = documentUrls;
 
-                // Call service; service will handle user info from JWT
                 var result = await _service.UpdateExpenseSafe(expenseId, dto);
 
                 if (!result.IsSuccess)
+                {
+                    _logger.LogWarning("Failed to update Expense {ExpenseId}: {Message}", expenseId, result.Message);
                     return BadRequest(new { success = false, message = result.Message });
+                }
+
+                _logger.LogInformation("Expense {ExpenseId} updated successfully", expenseId);
 
                 return Ok(new
                 {
@@ -135,20 +108,9 @@ namespace ReimbursementTrackerApp.Controllers
                     updatedExpense = result.Expense
                 });
             }
-            catch (KeyNotFoundException ex)
-            {
-                return NotFound(new { success = false, message = ex.Message });
-            }
-            catch (InvalidOperationException ex)
-            {
-                return BadRequest(new { success = false, message = ex.Message });
-            }
-            catch (UnauthorizedAccessException ex)
-            {
-                return Unauthorized(new { success = false, message = ex.Message });
-            }
             catch (Exception ex)
             {
+                _logger.LogError(ex, "Error updating Expense {ExpenseId}", expenseId);
                 return StatusCode(500, new { success = false, message = "Unexpected error", details = ex.Message });
             }
         }
@@ -160,21 +122,19 @@ namespace ReimbursementTrackerApp.Controllers
         [Authorize(Roles = "Employee,Manager,Finance,Admin")]
         public async Task<IActionResult> SubmitExpense(string expenseId)
         {
+            _logger.LogInformation("Request to submit Expense {ExpenseId}", expenseId);
+
             try
             {
                 var result = await _service.SubmitExpense(expenseId);
+
+                _logger.LogInformation("Expense {ExpenseId} submitted successfully", expenseId);
+
                 return Ok(result);
-            }
-            catch (KeyNotFoundException ex)
-            {
-                return NotFound(new { message = ex.Message });
-            }
-            catch (InvalidOperationException ex)
-            {
-                return BadRequest(new { message = ex.Message });
             }
             catch (Exception ex)
             {
+                _logger.LogError(ex, "Error submitting Expense {ExpenseId}", expenseId);
                 return StatusCode(500, new { message = "Unexpected error", details = ex.Message });
             }
         }
@@ -186,16 +146,22 @@ namespace ReimbursementTrackerApp.Controllers
         [Authorize]
         public async Task<IActionResult> DeleteExpense(string expenseId)
         {
+            _logger.LogInformation("Request to delete Expense {ExpenseId}", expenseId);
+
             var result = await _service.DeleteExpenseSafe(expenseId);
 
             if (!result.IsSuccess)
             {
+                _logger.LogWarning("Failed to delete Expense {ExpenseId}: {Message}", expenseId, result.Message);
+
                 return BadRequest(new
                 {
                     success = false,
                     message = result.Message
                 });
             }
+
+            _logger.LogInformation("Expense {ExpenseId} deleted successfully", expenseId);
 
             return Ok(new
             {
@@ -206,64 +172,44 @@ namespace ReimbursementTrackerApp.Controllers
         }
 
         // =====================================================
-        // GET EXPENSE BY ID
-        // =====================================================
-        [HttpGet("{expenseId}")]
-        [Authorize(Roles = "Employee,Manager,Finance,Admin")]
-        public async Task<IActionResult> GetExpenseById(string expenseId)
-        {
-            try
-            {
-                var expense = await _service.GetExpenseById(expenseId);
-
-                if (expense == null)
-                    return NotFound(new { message = "Expense not found or access denied." });
-
-                return Ok(expense);
-            }
-            catch (Exception ex)
-            {
-                return StatusCode(500, new { message = "Failed to fetch expense", details = ex.Message });
-            }
-        }
-
-        // =====================================================
         // GET ALL EXPENSES
         // =====================================================
         [HttpPost("all")]
         [Authorize(Roles = "Manager,Finance,Admin")]
         public async Task<IActionResult> GetAllExpenses([FromQuery] PaginationParams paginationParams)
         {
+            _logger.LogInformation("Fetching all expenses. Page {Page}, Size {Size}",
+                paginationParams.PageNumber, paginationParams.PageSize);
+
             try
             {
                 var expenses = await _service.GetAllExpenses(paginationParams);
+
+                _logger.LogInformation("Expenses fetched successfully");
+
                 return Ok(expenses);
             }
             catch (Exception ex)
             {
+                _logger.LogError(ex, "Error fetching all expenses");
                 return StatusCode(500, new { message = "Failed to fetch expenses", details = ex.Message });
             }
         }
-        // =====================================================
-        // GET user EXPENSES
-        // =====================================================
 
-
+        // =====================================================
+        // GET MY EXPENSES
+        // =====================================================
         [HttpGet("userexpenses")]
-        [Authorize] // 🔒 Any authenticated user
+        [Authorize]
         public async Task<IActionResult> GetMyExpenses()
         {
+            _logger.LogInformation("Fetching current user expenses");
+
             var result = await _service.GetMyExpenses();
+
+            _logger.LogInformation("Fetched {Count} expenses for current user", result?.Count ?? 0);
+
             return Ok(result);
         }
-
-        ////employee expense
-        //[HttpGet("Users")]
-        //[Authorize(Roles = "Employee,Admin,Manager,Finance")]
-        //public async Task<IActionResult> GetMyExpenses()
-        //{
-        //    var result = await _service.GetMyExpenses();
-        //    return Ok(result);
-        //}
     }
 }

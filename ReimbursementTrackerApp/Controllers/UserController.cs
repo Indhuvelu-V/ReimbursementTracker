@@ -23,25 +23,25 @@ namespace ReimbursementTrackerApp.Controllers
         // =====================================================
         // 🔹 1️⃣ REGISTER USER (Anyone)
         // =====================================================
+       
         [HttpPost("register")]
         [AllowAnonymous]
-        public async Task<IActionResult> Register([FromBody]CreateUserRequestDto request)
+        public async Task<IActionResult> Register([FromBody] CreateUserRequestDto request)
         {
             try
             {
                 var result = await _userService.CreateUser(request);
-                if (result == null)
-                    return BadRequest("User already exists or duplicate insertion");
-
                 return Ok(result);
+            }
+            catch (InvalidOperationException ex)
+            {
+                return BadRequest(ex.Message); // ✅ Proper error for duplicate user
             }
             catch (Exception ex)
             {
-                // Log exception here if needed
-                return StatusCode(500, $"Internal server error: {ex.Message}");
+                return StatusCode(500, ex.InnerException?.Message ?? ex.Message);
             }
         }
-
         // =====================================================
         // 🔹 2️⃣ GET USER BY ID (Any authenticated user)
         // =====================================================
@@ -73,23 +73,6 @@ namespace ReimbursementTrackerApp.Controllers
             var users = await _userService.GetAllUsers(paginationParams);
             return Ok(users);
         }
-       ////EmployeeDashboard dashboard
-       // [HttpGet("dashboard")]
-       // [Authorize(Roles = "Employee")]
-       // public async Task<IActionResult> GetDashboard()
-       // {
-            
-       //     var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
 
-       //     if (string.IsNullOrWhiteSpace(userId))
-       //         return Unauthorized();
-
-       //     var result = await _userService.GetEmployeeDashboard(userId);
-
-       //     if (result == null)
-       //         return NotFound("User not found");
-
-       //     return Ok(result);
-       // }
     }
 }

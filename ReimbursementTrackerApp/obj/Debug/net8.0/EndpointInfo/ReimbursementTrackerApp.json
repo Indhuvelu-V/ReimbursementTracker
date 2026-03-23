@@ -375,26 +375,6 @@
             "description": "OK"
           }
         }
-      },
-      "get": {
-        "tags": [
-          "Expense"
-        ],
-        "parameters": [
-          {
-            "name": "expenseId",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
-          }
-        }
       }
     },
     "/api/Expense/Submit/{expenseId}": {

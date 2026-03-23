@@ -1,6 +1,8 @@
 ﻿
+
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Logging; // ✅ add this
 using ReimbursementTrackerApp.Interfaces;
 using ReimbursementTrackerApp.Models.Common;
 using ReimbursementTrackerApp.Models.DTOs;
@@ -12,10 +14,14 @@ namespace ReimbursementTrackerApp.Controllers
     public class ApprovalController : ControllerBase
     {
         private readonly IApprovalService _approvalService;
+        private readonly ILogger<ApprovalController> _logger; // ✅ logger
 
-        public ApprovalController(IApprovalService approvalService)
+        public ApprovalController(
+            IApprovalService approvalService,
+            ILogger<ApprovalController> logger) // ✅ inject
         {
             _approvalService = approvalService;
+            _logger = logger;
         }
 
         // ======================================================
@@ -25,72 +31,68 @@ namespace ReimbursementTrackerApp.Controllers
         [Authorize(Roles = "Manager")]
         public async Task<IActionResult> ManagerApproval([FromBody] CreateApprovalRequestDto request)
         {
+            _logger.LogInformation("Manager approval request received for Expense {ExpenseId}", request.ExpenseId);
+
             try
             {
                 var result = await _approvalService.ManagerApproval(request);
+
+                _logger.LogInformation("Manager approval processed successfully for Expense {ExpenseId}", request.ExpenseId);
+
                 return Ok(result);
             }
             catch (KeyNotFoundException ex)
             {
+                _logger.LogWarning(ex, "Expense {ExpenseId} not found during approval", request.ExpenseId);
                 return NotFound(new { message = ex.Message });
             }
             catch (InvalidOperationException ex)
             {
+                _logger.LogWarning(ex, "Invalid operation during approval for Expense {ExpenseId}", request.ExpenseId);
                 return BadRequest(new { message = ex.Message });
             }
             catch (ArgumentException ex)
             {
+                _logger.LogWarning(ex, "Invalid request data for Expense {ExpenseId}", request.ExpenseId);
                 return BadRequest(new { message = ex.Message });
             }
             catch (Exception ex)
             {
-                return StatusCode(500, new { message = "An unexpected error occurred.", details = ex.Message });
+                _logger.LogError(ex, "Unexpected error during manager approval for Expense {ExpenseId}", request.ExpenseId);
+                return StatusCode(500, new
+                {
+                    message = "An unexpected error occurred.",
+                    details = ex.Message
+                });
             }
         }
 
         // ======================================================
-        // 2️⃣ Finance Approval (Payment)
-        // ======================================================
-        //[HttpPost("finance")]
-        //[Authorize(Roles = "Finance")]
-        //public async Task<IActionResult> FinanceApproval([FromQuery] string expenseId, [FromQuery] string financeId)
-        //{
-        //    try
-        //    {
-        //        var result = await _approvalService.FinanceApproval(expenseId, financeId);
-        //        return Ok(result);
-        //    }
-        //    catch (KeyNotFoundException ex)
-        //    {
-        //        return NotFound(new { message = ex.Message });
-        //    }
-        //    catch (InvalidOperationException ex)
-        //    {
-        //        return BadRequest(new { message = ex.Message });
-        //    }
-        //    catch (Exception ex)
-        //    {
-        //        return StatusCode(500, new { message = "An unexpected error occurred.", details = ex.Message });
-        //    }
-        //}
-
-        // ======================================================
-        // 3️⃣ Admin View All Approvals
+        // 2️⃣ Admin View All Approvals
         // ======================================================
         [HttpGet("all")]
         [Authorize(Roles = "Admin")]
-     
         public async Task<IActionResult> GetAllApprovals([FromQuery] PaginationParams paginationParams)
         {
+            _logger.LogInformation("Request to fetch all approvals. Page {Page}, Size {Size}",
+                paginationParams.PageNumber, paginationParams.PageSize);
+
             try
             {
-               
                 var approvals = await _approvalService.GetAllApprovals(paginationParams);
+
+                _logger.LogInformation("Approvals fetched successfully");
+
                 return Ok(approvals);
             }
             catch (Exception ex)
             {
-                return StatusCode(500, new { message = "An unexpected error occurred.", details = ex.Message });
+                _logger.LogError(ex, "Error fetching approvals");
+                return StatusCode(500, new
+                {
+                    message = "An unexpected error occurred.",
+                    details = ex.Message
+                });
             }
         }
     }

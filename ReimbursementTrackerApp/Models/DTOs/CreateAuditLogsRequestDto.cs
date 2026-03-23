@@ -12,7 +12,7 @@ namespace ReimbursementTrackerApp.Models.DTOs
         [Required]
         public string UserId { get; set; } = string.Empty;
         public string UserName { get; set; } = string.Empty;
-        public UserRole Role { get; set; }
+        public UserRole? Role { get; set; }
 
         [Required]
         public string Action { get; set; } = string.Empty; // e.g., "Created Expense"
@@ -23,16 +23,7 @@ namespace ReimbursementTrackerApp.Models.DTOs
 
         public List<string>? DocumentUrls { get; set; }
         public List<string>? OldDocumentUrls { get; set; }
-        //public string DocumentUrlsJson { get; set; } = string.Empty;
 
-        //[NotMapped]
-        //public List<string> DocumentUrls
-        //{
-        //    get => string.IsNullOrEmpty(DocumentUrlsJson)
-        //        ? new List<string>()
-        //        : JsonSerializer.Deserialize<List<string>>(DocumentUrlsJson) ?? new List<string>();
-        //    set => DocumentUrlsJson = JsonSerializer.Serialize(value);
-        //}
 
         public DateTime Date { get; set; } = DateTime.UtcNow;
 
